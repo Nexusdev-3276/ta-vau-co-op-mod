@@ -53,7 +53,7 @@
         "useOldMainMenu": false,
         "chatEnabled": true,
         "redTheme": true,
-        "imgui": false
+        "imgui": true
     },
     "lua": {
         "customMapsMenu": true,
