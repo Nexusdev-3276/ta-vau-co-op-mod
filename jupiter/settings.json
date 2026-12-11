@@ -1,0 +1,68 @@
+{
+    "graphics": {
+        "textureStreaming": true
+    },
+    "server": {
+        "general": {
+            "sv_cheats": true,
+            "noclip": true,
+            "brJoinInProgress": true,
+            "voiceChat": false,
+            "connectString": true,
+            "omniMovement": true
+        },
+        "mapEnts": {
+            "customSpawnLists": true,
+            "customSpawnVars": true
+        },
+        "gsc": {
+            "customGscEnabled": true
+        }
+    },
+    "player": {
+        "data": {
+            "username": "Player",
+            "clanTag": "",
+            "language": "eng"
+        },
+        "xuid": 84729202064
+    },
+    "keys": {
+        "chat": "T",
+        "chatTeam": "Y",
+        "menu": "INS",
+        "noclip": "N"
+    },
+    "debug": {
+        "overlays": false
+    },
+    "logging": {
+        "logEnabled": false,
+        "logToFile": false,
+        "gsc": {
+            "logStringEnabled": true,
+            "logPrintEnabled": true,
+            "sysPrintEnabled": true
+        }
+    },
+    "discord_rpc": {
+        "rpcEnabled": true
+    },
+    "misc": {
+        "serverBrowser": true,
+        "useOldMainMenu": false,
+        "chatEnabled": true,
+        "redTheme": true,
+        "imgui": false
+    },
+    "lua": {
+        "customMapsMenu": true,
+        "customGamemodesMenu": true,
+        "hideMainMenuStats": false
+    },
+    "dev": {
+        "frontEndSceneEnabled": true,
+        "customImages": true
+    },
+    "version": 1
+}
