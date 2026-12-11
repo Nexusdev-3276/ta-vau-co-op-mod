@@ -1,6 +1,6 @@
 # Install Mod "Ta Vau Co-op"
 # Usage: powershell -ExecutionPolicy Bypass -File Install-Mod.ps1
-# Le script cherche automatiquement le dossier du jeu (Pictures\Modern Warfare III 1.21 ou Steam) et copie le settings modifie.
+# Le script trouve automatiquement le dossier du jeu et copie le settings modifie.
 
 $ErrorActionPreference = 'Stop'
 
@@ -30,8 +30,8 @@ if (-not (Test-Path $dest)) { Write-Output "ERREUR: $dest introuvable"; exit 1 }
 $backup = "$dest.bak"
 if (-not (Test-Path $backup)) { Copy-Item $dest $backup; Write-Output "Backup cree: $backup" }
 
-# Copie du settings modifie (du dossier du repo)
-$repo = Split-Path -Parent $PSScriptRoot
+# Copie du settings modifie (le dossier 'jupiter' a ete cree a la racine du repo)
+$repo = $PSScriptRoot
 Copy-Item (Join-Path $repo 'jupiter\settings.json') $dest -Force
 Write-Output "OK: settings.json modifie (noclip, sv_cheats actives)."
 Write-Output "Le mod est installe. Relance le jeu."
