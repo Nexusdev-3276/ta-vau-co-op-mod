@@ -50,7 +50,7 @@
     },
     "misc": {
         "serverBrowser": true,
-        "useOldMainMenu": false,
+        "useOldMainMenu": true,
         "chatEnabled": true,
         "redTheme": true,
         "imgui": true

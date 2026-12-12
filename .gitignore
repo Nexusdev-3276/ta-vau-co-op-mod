@@ -1,2 +1,7 @@
 # Backup du settings original créé par l'install
 settings.json.bak
+
+# Générés localement — ne pas versionner
+__pycache__/
+*.pyc
+server/game_settings.json
